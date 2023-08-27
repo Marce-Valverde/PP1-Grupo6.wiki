@@ -1,0 +1,1 @@
+Encuentro de integrantes del grupo para definir set de datos y repaso de consigna.
