@@ -1,0 +1,1 @@
+Se definió objeto de estudio del proyecto, se delinearon los items del proyecto como por ejemplo modelo, metodología, alcance del proyecto, registro en Trello de la consigna solicitada.
