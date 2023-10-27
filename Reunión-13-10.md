@@ -1,0 +1,1 @@
+Se definieron criterios respecto a la limpieza de datos.
